@@ -2,3 +2,8 @@ theme: jekyll-theme-cayman
 theme: jekyll-theme-cayman
 title: Sahanie Grant
 description: Data Analytics Portfolio
+
+header_pages:
+  - index.md
+  - capstone.md
+  - artifacts.md
