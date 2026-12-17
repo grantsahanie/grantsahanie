@@ -40,3 +40,9 @@ We analyzed 179 communes across ~12,900 monthly forecasts, clustering them into 
 - Next: add visitor origin, weather, and exchange rates; rerun with lagged capacity; build forecast ranges; package the Colab notebook.
 
 [View code on GitHub](https://github.com/grantsahanie/grantsahanie) | [FSO Data Source](https://statistik.admin.ch/en/asset/36997218)
+
+
+---
+
+## Contact
+[gsahanie@yahoo.com](mailto:gsahanie@yahoo.com) | [LinkedIn](https://www.linkedin.com/in/sahanie-grant-220a06166) | [GitHub](https://github.com/grantsahanie)
