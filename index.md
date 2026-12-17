@@ -24,6 +24,8 @@ We analyzed 179 communes across ~12,900 monthly forecasts, clustering them into 
 - Beats the benchmark in **154 of 179 communes**.
 - Size-weighted error drops from ~7% to ~6%, so models do even better in high-volume communes.
 - In a typical 223-room commune, a 3-month forecast misses by **337 room nights/month** vs. 376 for the benchmark — about 11 vs. 12 rooms a night.
+- 
+![Translating forecast error into rooms and occupancy](images/errors-in-rooms.png)
 
 ![Best method by destination type and horizon](images/method-by-destination.png)
 
